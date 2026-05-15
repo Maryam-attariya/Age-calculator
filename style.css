@@ -60,12 +60,17 @@ button {
     font-weight: 600;
     color: white;
     cursor: pointer;
-    background: linear-gradient(135deg, #073217, #0b6119);
+    background: linear-gradient(135deg, #30a059, #0b6119);
     transition: 0.3s;
 }
 
 button:hover {
     transform: scale(1.03);
+}
+#dob{
+    font-size: 15px;
+    color: antiquewhite;
+    margin-bottom: 10px;
 }
 p {
     margin-top: 18px;
